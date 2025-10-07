@@ -1,5 +1,11 @@
 # <img src="public/logo.png" alt="Vastra Logo" width="40" align="center"/> Vastra
 
+![React](https://img.shields.io/badge/React-19.1.1-blue?logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue?logo=typescript)
+![Vite](https://img.shields.io/badge/Vite-7.1-646CFF?logo=vite)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.1-38B2AC?logo=tailwind-css)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 Festive photo transformation web application powered by Google's Gemini 2.5 Flash Image AI.
 
 ## Overview
