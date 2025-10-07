@@ -1,4 +1,4 @@
-# Vastra
+# <img src="public/logo.png" alt="Vastra Logo" width="40" align="center"/> Vastra
 
 Festive photo transformation web application powered by Google's Gemini 2.5 Flash Image AI.
 
@@ -36,22 +36,26 @@ Vastra allows users to upload their photo and transform it with festive themes o
 ## Installation
 
 1. Clone the repository:
+
 ```bash
 git clone <repository-url>
 cd vastra
 ```
 
 2. Install dependencies:
+
 ```bash
 npm install
 ```
 
 3. Create a `.env` file in the root directory:
+
 ```bash
 cp .env.example .env
 ```
 
 4. Add your Gemini API key to `.env`:
+
 ```
 VITE_GEMINI_API_KEY=your_api_key_here
 ```
@@ -63,6 +67,7 @@ Get your API key from: https://aistudio.google.com/apikey
 ### Development
 
 Start the development server:
+
 ```bash
 npm run dev
 ```
@@ -72,6 +77,7 @@ The application will be available at `http://localhost:5173`
 ### Build
 
 Create a production build:
+
 ```bash
 npm run build
 ```
@@ -79,6 +85,7 @@ npm run build
 ### Preview
 
 Preview the production build:
+
 ```bash
 npm run preview
 ```
@@ -140,8 +147,4 @@ Ensure the `VITE_GEMINI_API_KEY` environment variable is set in your deployment 
 
 ## License
 
-[Add your license here]
-
-## Contact
-
-[Add contact information here]
+MIT
